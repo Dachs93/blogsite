@@ -43,4 +43,4 @@ group :development do
   gem "web-console"
 end
 
-gem "commonmarker", "~> 2.10"
+gem "commonmarker", "~> 3.0"
